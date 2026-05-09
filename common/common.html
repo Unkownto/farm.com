@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Formulation Calculator</title>
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+    <header>
+        <h1>Agricultural Formulation Calculator</h1>
+    </header>
+    <main>
+        <section>
+            <form>
+                <header>
+                    <h2>FARM DETAILS.
+                    </h2>
+                </header>
+                    <label>Farm Name:</label>
+                    <input type="text" name="Farm name"  id="farm_name" placeholder="Enter your farm name">
+                    <br> <br>    
+                    <label>Number of Birds:</label>
+                    <input type="number" placeholder="Enter your number of birds" id="num-birds"><br><br>
+                    <label>Unit Cost of Bird:</label>
+                    <input type="number" placeholder="Enter the unit-cost of day old chick" id="unit-cost"><br><br>
+                    <label>Select your desired Projected Week (week 1 - 12) :</label>
+                    <select id="projected-week">
+                      <option value="1">Week 1</option>
+                      <option value="2">Week 2</option>
+                      <option value="3">Week 3</option>
+                      <option value="4">Week 4</option>
+                      <option value="5">Week 5</option>
+                      <option value="6">Week 6</option>
+                      <option value="7">Week 7</option>
+                      <option value="8">Week 8</option>
+                      <option value="9">Week 9</option>
+                      <option value="10">Week 10</option>
+                      <option value="11">Week 11</option>
+                      <option value="12">Week 12</option>
+                    </select><br><br>
+
+                    <label>Arrival Date:</label>
+                    <input type="date" id="arrival" placeholder="Arrival Date" readonly >
+                    <br>
+                    <h4 style="background-color: goldenrod; border-radius: 4%; height: 30px;"><p class="align" align="center">Expenditures</p></h4>
+                    <label>Total Cost of Vaccines:</label>
+                    <input type="number" placeholder="Estimate vaccine bill " name="vaccine_cost" id="total" ><br><br>
+                    <label>Total Cost of Drugs:</label>
+                    <input type="number" placeholder="Estimate drug bill" name="drug_cost"><br><br>
+                    <label>Salary/Labour Cost:</label>
+                    <input type="number" placeholder="Estimate salary/labour bill " name="labour_cost"><br><br>
+                    <label>Others:</label>
+                    <input type="number" placeholder="Estimate other bills" name="other_cost"><br><br>
+
+                    <label style="background-color: goldenrod; border-radius: 4%; height: 30px;"><p class="align" align="center"><b>Projected Starter Feed (week 1-4)</b></p></label>
+                    <label>Price per Bag:</label>
+                    <input type="number" placeholder="Enter Price per bag in your Location" name="starter_feed_price"><br><br>
+
+
+                    <label style="background-color: goldenrod; border-radius: 4%; height: 30px;" ><p class="align" align="center "><b>Projected Finisher Feed (week 5-12)</b></p></label>
+                    <label>Price per Bag:</label>
+                    <input type="number" placeholder="Enter Price per bag of feed in your Location" name="finisher_feed_price"><br><br>
+                  </form>
+                  <button id="reset-btn"><a href="#">Reset</a></button>
+                  <br> <br>
+                     <button onclick="calculateAndRedirect()">Calculate</button> 
+            </form>
+        </section>
+    </main>
+    <!-- ... (rest of the code remains the same) -->
+<script src="script.js" ></script>
+
+</body>
+</html>

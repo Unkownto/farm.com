@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculated </title>
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+    <header>
+        <h1>Agricultural Formulation Calculator</h1>
+    </header>
+    <main>
+        <section>
+            <form>
+                <header>
+                    <h2>FARM DETAILS.
+                    </h2>
+                </header>
+                    <label>Farm Name:</label>
+                    <input type="text" id="farm-name" name="Farm name" readonly>
+                    <br> <br>    
+                    <label>Number of Birds:</label>
+                    <input type="number" id="num-birds" readonly ><br><br>
+                    <label>Unit Cost of Bird:</label>
+                    <input type="number" id="unit-cost" readonly ><br><br>
+                    <label>Projected Week:</label>
+                    <select id="projected-week" readonly >
+                      <option value="1">Week 1</option>
+                      <option value="2">Week 2</option>
+                      <option value="3">Week 3</option>
+                      <option value="4">Week 4</option>
+                      <option value="5">Week 5</option>
+                      <option value="6">Week 6</option>
+                      <option value="7">Week 7</option>
+                      <option value="8">Week 8</option>
+                      <option value="9">Week 9</option>
+                      <option value="10">Week 10</option>
+                      <option value="11">Week 11</option>
+                      <option value="12">Week 12</option>
+                    </select><br><br>
+
+                    <label>Arrival Date:</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+
+
+                    <br>
+                    <h4 style="background-color: goldenrod; height: 30px;"><p class="align" align="center">Expenditures</p></h4>
+                    <label>Total Cost of Birds:</label>
+                    <input type="number" id="total" readonly><br><br>
+                    <label>Total Cost of Vaccines:</label>
+                    <input type="number" name="vaccine_cost" readonly ><br><br>
+                    <label>Total Cost of Drugs:</label>
+                    <input type="number" name="drug_cost" readonly ><br><br>
+                    <label>Labour Cost:</label>
+                    <input type="number" name="labour_cost" readonly ><br><br>
+                    <label>Others:</label>
+                    <input type="number" name="other_cost" readonly ><br><br>
+
+                    <h4 style="background-color: goldenrod; height: 30px;"><p class="align" align="center">Vaccination Schedule</p></h4>
+                    <label>Deworming Date:</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+                    <label>Brooding Ends:</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+                    <label>First Gomboro(7th day):</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+                    <label>First Lasota(14th day):</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+                    <label>Secound Gomboro(21st day):</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+                    <label>Secound Lasota(28th day):</label>
+                    <input type="date" id="arrival-date" placeholder="Arrival Date" readonly>
+
+                    <h4 style="background-color: goldenrod; height: 30px;"><p class="align" align="center">Housing Dimension Required</p></h4>
+                    <label>Housing (ft2 area):</label>
+                    <input type="number" name="starter_feed_price" readonly>
+
+                    <label style="background-color: goldenrod; height: 30px;"><p align="center"><b>Projected Starter Feed (week 1-4)</b></p></label>
+                    <label>Price per Bag:</label>
+                    <input type="number" name="starter_feed_price" readonly>
+
+                    <label>Estimated no of Feed Bags requireds:</label>
+                    <input type="number" id="feed-starter" readonly>
+                    <label>Total Cost:</label>
+                    <input type="number" id="feed-starter" readonly>
+                    
+
+                    <label style="background-color: goldenrod; height: 30px;" ><p class="align" align="center "><b>Projected Finisher Feed (week 5-12)</b></p></label>
+                    <label>Price per Bag:</label>
+                    <input type="number" name="finisher_feed_price" readonly>
+
+                    <label>Estimated no of Feed Bags requireds:</label>
+                    <input type="number" id="feed-starter" readonly>
+                    <label>Total Cost:</label>
+                    <input type="number" id="feed-starter" readonly>
+
+                    <label style="color: lightcoral;">Total Estimated no of Feed Bags requireds:</label>
+                    <input type="number" id="feed-starter" readonly>
+                    <br> <br> <br> <br>
+                    <section1>
+                    <div class="container">
+                    <input class="input" type="number" readonly>  is the cost of raising
+                    <input class="input" type="number"readonly > broilers for 
+                    <input class="input" type="number">  week <p></p> Average cost per bird is
+                    <input class="input" type="number" readonly>
+                    <button onclick="window.print()" >Click here to print</button>
+                </div>
+            </section1>
+                  </form>
+                
+            </form>
+        </section>
+    </main>
+
+    <!-- ... (rest of the code remains the same) -->
+
+<script>
+    window.onload = function() {
+      const calculatedValues = JSON.parse(localStorage.getItem('calculatedValues'));
+      document.getElementById("farm-name").value = calculatedValues.farmName;
+      document.getElementById("num-birds").value = calculatedValues.numBirds;
+      document.getElementById("unit-cost").value = calculatedValues.unitCost;
+      document.getElementById("projected-week").value = calculatedValues.projectedWeek;
+      document.getElementById("arrival-date").value = calculatedValues.arrivalDate;
+      document.getElementById("total").value = calculatedValues.total;
+      document.getElementById("feed-starter").value = calculatedValues.feedStarterRate;
+      // Update other fields with calculated values
+    }
+  </script>
+  
+</body>
+</html>
